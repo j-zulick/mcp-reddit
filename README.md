@@ -71,3 +71,22 @@ The most upvoted thread is the Dev Diary #126, which provides an in-depth look a
 
 Would you like me to elaborate on any of these points or provide more details about the Victoria 3 update?
 ``` 
+
+## Publication and release
+
+This section applies to changes maintained in this fork.
+
+- Check the default branch, relevant PRs, tags, releases, assets, and workflow
+  triggers before publishing. Continue matching work. If the requested result
+  already exists, verify it and report the existing URL.
+- Keep documentation-only changes on the default branch through the normal
+  review process. Create a release when requested or when this repository's
+  distribution process requires one. Preserve published tags. If a write times
+  out, inspect the remote state before retrying.
+- Run this repository's required checks on the candidate being delivered.
+  Verify the actual user path. Open the rendered docs or demo, or download
+  and run the published asset when the task includes a release.
+- Lead public examples with the user, their decision, and a working result.
+  Label fixtures, recorded observations, and measured outcomes. Link evidence
+  for claims, preserve upstream credit, and review public files and assets
+  for confidential material and credentials.
